@@ -1,0 +1,3 @@
+celery -A core worker -P solo -l debug
+
+celery -A core worker -l debug. ----> not working
