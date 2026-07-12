@@ -1,2 +1,4 @@
 backend/core/media
 .gitignore
+backend/qdrant_storage
+db.sqlite3
